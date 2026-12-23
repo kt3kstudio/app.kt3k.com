@@ -67,12 +67,9 @@ nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
   .apps .stores { grid-column: 2; }
 }
 @media (max-width: 760px) {
-  main, footer { text-align: center; }
-  .icon { margin-inline: auto; }
-  .stores, footer, nav { justify-content: center; }
-  .lead, .note, .apps p { margin-inline: auto; }
-  .apps li { grid-template-columns: minmax(0, 1fr); }
-  .apps .stores { grid-column: 1; }
+  .stores { justify-content: center; }
+  .stores img { height: 48px; }
+  .apps .stores { grid-column: 1 / -1; }
   .hero { grid-template-columns: minmax(0, 1fr); height: auto; padding-top: 20px; gap: 0; }
   .phone { height: 440px; border-bottom: 0; border-radius: 48px 48px 0 0; width: min(100%, 340px); }
   .features, dl { grid-template-columns: minmax(0, 1fr); }
