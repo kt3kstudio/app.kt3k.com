@@ -33,10 +33,8 @@ header a { padding-block: 9px; text-decoration: none; }
 h1 { font-size: clamp(52px, 7vw, 84px); margin: 24px 0 14px; }
 .lead { font-size: 21px; line-height: 1.45; max-width: 26em; }
 .stores { display: flex; flex-wrap: wrap; gap: 12px; margin: 30px 0 20px; }
-.store { background: var(--gold); color: #141826; padding: 12px 22px; border-radius: 12px; font-weight: 600; font-size: 19px; line-height: 1.3; text-decoration: none; }
-.store:hover { background: #f4cd7c; }
-.store small { display: block; font-size: 14px; font-weight: 400; }
-.note { font-size: 16px; }
+.stores img { height: 54px; width: auto; max-width: none; }
+.note { font-size: 16px; max-width: 34em; }
 .phone { align-self: start; justify-self: center; width: min(100%, 370px); margin-top: 48px; border: 9px solid #0b1226; border-radius: 48px; overflow: hidden; }
 
 .intro { background: var(--lapis); color: var(--ivory); padding-block: 48px 72px; }
@@ -69,12 +67,15 @@ nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
   .apps .stores { grid-column: 2; }
 }
 @media (max-width: 760px) {
+  main, footer { text-align: center; }
+  .icon { margin-inline: auto; }
+  .stores, footer, nav { justify-content: center; }
+  .lead, .note, .apps p { margin-inline: auto; }
+  .apps li { grid-template-columns: minmax(0, 1fr); }
+  .apps .stores { grid-column: 1; }
   .hero { grid-template-columns: minmax(0, 1fr); height: auto; padding-top: 20px; gap: 0; }
   .phone { height: 440px; border-bottom: 0; border-radius: 48px 48px 0 0; width: min(100%, 340px); }
   .features, dl { grid-template-columns: minmax(0, 1fr); }
   .features { padding-block: 56px; gap: 48px; }
   dl { gap: 24px; }
-}
-@media (max-width: 480px) {
-  .apps .stores { grid-column: 1 / -1; }
 }
